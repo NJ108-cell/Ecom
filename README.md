@@ -13,6 +13,18 @@
 </details>
 
 
+<table>
+<tr><td colspan="5" align="center"><strong>STOREFRONT SIGNAL / LIVE REPOSITORY PULSE</strong><br><sub>Project-level counters and activity, not account-wide profile totals.</sub></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/Ecom/stargazers"><img src="https://img.shields.io/github/stars/NJ108-cell/Ecom?style=for-the-badge&amp;color=22C55E&amp;logo=github&amp;logoColor=white" alt="Ecom Stars"></a> <a href="https://github.com/NJ108-cell/Ecom/network/members"><img src="https://img.shields.io/github/forks/NJ108-cell/Ecom?style=for-the-badge&amp;color=22C55E&amp;logo=github&amp;logoColor=white" alt="Ecom Forks"></a> <a href="https://github.com/NJ108-cell/Ecom/issues"><img src="https://img.shields.io/github/issues/NJ108-cell/Ecom?style=for-the-badge&amp;color=22C55E&amp;logo=github&amp;logoColor=white" alt="Ecom Issues"></a> <a href="https://github.com/NJ108-cell/Ecom/graphs/contributors"><img src="https://img.shields.io/github/contributors/NJ108-cell/Ecom?style=for-the-badge&amp;color=22C55E&amp;logo=github&amp;logoColor=white" alt="Ecom Contributors"></a> <a href="https://github.com/NJ108-cell/Ecom/pulse"><img src="https://img.shields.io/github/commit-activity/m/NJ108-cell/Ecom?style=for-the-badge&amp;color=22C55E&amp;logo=github&amp;logoColor=white" alt="Ecom Monthly commits"></a></td></tr>
+<tr><td colspan="5" align="center"><a href="https://github.com/NJ108-cell/Ecom/pulse">Activity timeline</a> · <a href="https://github.com/NJ108-cell/Ecom/graphs/languages">Language mix</a> · <a href="https://github.com/NJ108-cell/Ecom/graphs/contributors">Contributor graph</a> · <a href="https://github.com/NJ108-cell/Ecom/issues">Issue tracker</a></td></tr>
+</table>
+
+<details><summary>Explore the live project dashboard</summary>
+
+[Repository overview](https://github.com/NJ108-cell/Ecom) · [Commit history](https://github.com/NJ108-cell/Ecom/commits) · [Release history](https://github.com/NJ108-cell/Ecom/releases)
+
+</details>
+
 ## Overview
 
 Ecom is a responsive front-end shopping website built with HTML, CSS, and JavaScript.  
