@@ -4,7 +4,14 @@
 
 **Project dashboard:** [Repository](https://github.com/NJ108-cell/Ecom) · [Issues](https://github.com/NJ108-cell/Ecom/issues) · [Commits](https://github.com/NJ108-cell/Ecom/commits/master) · [Releases](https://github.com/NJ108-cell/Ecom/releases)
 
-[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
+<table><tr><td><strong>STORE FRONT / CUSTOMER JOURNEY</strong><br>A responsive commerce interface arranged around browsing, product discovery, and purchase intent.</td><td align="center"><code>HOME</code> → <code>CATALOG</code> → <code>PRODUCT</code></td></tr></table>
+
+<details><summary>Browse the storefront map</summary>
+
+[Core pages](#core-pages-and-ui-sections) · [Features](#features) · [Technology](#tech-stack)
+
+</details>
+
 
 ## Overview
 
@@ -39,7 +46,7 @@ Open the site in a modern browser and use its navigation and interactive page co
 
 ## Detailed documentation
 
-## 🧾 Overview
+##  Overview
 
 **E-Commerce Website** is a responsive front-end project created to simulate a basic online shopping platform with a polished user interface and structured product presentation. It focuses on **layout design**, **responsive styling**, and **interactive UI behavior** using only core web technologies.
 
@@ -47,7 +54,7 @@ The project demonstrates how a clean front-end can create a user-friendly shoppi
 
 ---
 
-## 🎯 Purpose
+##  Purpose
 
 This project was built to strengthen front-end development fundamentals, especially in the context of **real-world web UI design**. It focuses on:
 
@@ -63,18 +70,18 @@ It serves as a strong foundation for learners building toward full-stack e-comme
 
 ## ✨ Features
 
-- 🏠 Responsive homepage layout
-- 📦 Structured product listing section
-- 🔎 Product detail view
-- 🧭 Navigation bar and footer
-- 🛒 Add to cart interface (UI level)
-- 🎨 Clean and modern design
-- 📱 Mobile-friendly structure
+-  Responsive homepage layout
+-  Structured product listing section
+-  Product detail view
+-  Navigation bar and footer
+-  Add to cart interface (UI level)
+-  Clean and modern design
+-  Mobile-friendly structure
 - ⚡ Lightweight front-end implementation
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |------|------------|
@@ -91,7 +98,7 @@ It serves as a strong foundation for learners building toward full-stack e-comme
 
 ---
 
-## 🏗️ Frontend Architecture
+##  Frontend Architecture
 
 ```mermaid
 flowchart LR
@@ -108,7 +115,7 @@ flowchart LR
 
 ---
 
-## 📌 Core Pages and UI Sections
+##  Core Pages and UI Sections
 
 | Section | Description |
 |--------|-------------|
@@ -120,7 +127,7 @@ flowchart LR
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```bash
 E-Commerce-Website/
@@ -134,7 +141,7 @@ E-Commerce-Website/
 
 ---
 
-## ⚙️ How to Run
+## ⚙ How to Run
 
 ### 1. Clone the repository
 
@@ -156,7 +163,7 @@ You can also use VS Code Live Server for a smoother local preview.
 
 ---
 
-## 💡 What This Project Demonstrates
+##  What This Project Demonstrates
 
 This project helps practice and demonstrate:
 
@@ -171,7 +178,7 @@ It is useful as both a **learning project** and a **portfolio-ready front-end sh
 
 ---
 
-## 🖥 User Experience Highlights
+##  User Experience Highlights
 
 - Simple and clean shopping interface
 - Easy product browsing flow
@@ -181,7 +188,7 @@ It is useful as both a **learning project** and a **portfolio-ready front-end sh
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Backend integration using Node.js, PHP, or Django
 - Database connectivity for products and cart data
@@ -194,7 +201,7 @@ It is useful as both a **learning project** and a **portfolio-ready front-end sh
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome.
 
@@ -212,7 +219,7 @@ git push origin feature/improve-product-ui
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Developed as a **front-end web development practice project** to improve skills in responsive design, page structuring, and interactive e-commerce UI creation.
 
