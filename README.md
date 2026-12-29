@@ -1,22 +1,43 @@
-<div align="center">
+# E-commerce Website
 
-# 🛒 E-Commerce Website
+[![Stars](https://img.shields.io/github/stars/NJ108-cell/Ecom?style=flat-square)](https://github.com/NJ108-cell/Ecom/stargazers) [![Last commit](https://img.shields.io/github/last-commit/NJ108-cell/Ecom?style=flat-square&branch=master)](https://github.com/NJ108-cell/Ecom/commits/master) [![Primary language](https://img.shields.io/github/languages/top/NJ108-cell/Ecom?style=flat-square)](https://github.com/NJ108-cell/Ecom)
 
-### A responsive front-end shopping website built with HTML, CSS, and JavaScript for a clean, modern, and interactive online store experience.
+**Project dashboard:** [Repository](https://github.com/NJ108-cell/Ecom) · [Issues](https://github.com/NJ108-cell/Ecom/issues) · [Commits](https://github.com/NJ108-cell/Ecom/commits/master) · [Releases](https://github.com/NJ108-cell/Ecom/releases)
 
-![HTML5](https://img.shields.io/badge/HTML5-Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Interaction-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
-![Responsive](https://img.shields.io/badge/Responsive-Mobile%20Friendly-16a34a?style=for-the-badge)
-![Frontend](https://img.shields.io/badge/Project-Frontend%20Practice-7c3aed?style=for-the-badge)
+[Overview](#overview) · [Features](#features) · [Technology stack](#technology-stack) · [Getting started](#getting-started) · [Usage](#usage) · [Contributing](#contributing) · [Detailed documentation](#detailed-documentation)
 
-<br/>
+## Overview
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" alt="Tech Stack Icons" />
+Ecom is a responsive front-end shopping website built with HTML, CSS, and JavaScript.  
+It organizes products and navigation into a simple online-store experience.  
+The README describes local usage, interface structure, and possible future improvements.  
 
-</div>
+## Features
 
----
+- Browse organized product sections.
+- Navigate a responsive storefront interface.
+- Run the frontend locally without a backend requirement documented.
+
+## Technology stack
+
+- **Languages / implementation:** CSS, HTML, JavaScript.
+- **Frameworks and services:** Refer to the detailed project documentation; no additional dependencies are asserted here.
+
+## Getting started
+
+Open the project locally as described in the detailed documentation below.
+
+## Usage
+
+Open the site in a modern browser and use its navigation and interactive page controls.
+
+## Contributing
+
+1. Open an issue describing the proposed change or problem.
+2. Submit focused changes with a clear description and verification notes.
+3. Keep configuration and credentials out of commits.
+
+## Detailed documentation
 
 ## 🧾 Overview
 
